@@ -1,0 +1,4 @@
+$ curl -s localhost:18080/version
+{"cluster":"a","pod":"orders-api-7bdd86d868-hfdr2","service":"orders-api","version":"v1"}
+$ curl -s localhost:18081/version
+{"cluster":"b","pod":"orders-api-7c95676787-svl72","service":"orders-api","version":"v1"}

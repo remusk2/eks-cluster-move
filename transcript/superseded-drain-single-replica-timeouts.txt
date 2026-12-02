@@ -1,0 +1,7 @@
+### step 7b: same test, grace 30s + preStop 5s + GRACE_SECONDS=20
+deployment "orders-api" successfully rolled out
+restarting at t=5s
+requests=46 ok=42 errors=4  elapsed=21.1s
+codes={'timeout': 4, '200': 42}
+clusters={'unknown': '4 (8.7%)', 'a': '42 (91.3%)'}
+latency p50=1506.8ms p95=10011.5ms p99=10011.8ms max=10011.8ms

@@ -1,0 +1,12 @@
+### step 7b repeat 1
+requests=112 ok=112 errors=0  elapsed=21.1s
+codes={'200': 112}
+clusters={'a': '112 (100.0%)'}
+latency p50=1507.9ms p95=1518.7ms p99=1520.2ms max=1520.6ms
+deployment "orders-api" successfully rolled out
+### step 7b repeat 2
+requests=112 ok=112 errors=0  elapsed=21.1s
+codes={'200': 112}
+clusters={'a': '112 (100.0%)'}
+latency p50=1507.0ms p95=1518.5ms p99=1520.3ms max=1520.9ms
+deployment "orders-api" successfully rolled out

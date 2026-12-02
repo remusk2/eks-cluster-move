@@ -1,0 +1,17 @@
+### step 3: parity
+a: orders-api version=v1 cluster=a pod=orders-api-56f6586c56-snwbg
+b: orders-api version=v1 cluster=b pod=orders-api-b4f89fb99-k8vb5
+a: orders-api version=v1 cluster=a pod=orders-api-56f6586c56-xfbgd
+b: orders-api version=v1 cluster=b pod=orders-api-b4f89fb99-k8vb5
+a: orders-api version=v1 cluster=a pod=orders-api-56f6586c56-snwbg
+b: orders-api version=v1 cluster=b pod=orders-api-b4f89fb99-k8vb5
+
+### step 4: shadow traffic
+b served before: {"cluster":"b","served":14,"service":"orders-api","version":"v1"}
+mirror on
+requests=600 ok=600 errors=0  elapsed=15.0s
+codes={'200': 600}
+clusters={'a': '600 (100.0%)'}
+latency p50=10.8ms p95=18.9ms p99=21.3ms max=23.6ms
+b served after:  {"cluster":"b","served":219,"service":"orders-api","version":"v1"}
+mirror off

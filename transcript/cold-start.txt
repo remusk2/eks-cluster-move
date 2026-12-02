@@ -1,0 +1,13 @@
+### failure: readiness on /healthz, 8s warmup
+deployment "orders-api" successfully rolled out
+restarting at t=5s
+requests=800 ok=794 errors=6  elapsed=20.0s
+codes={'502': 6, '200': 794}
+clusters={'unknown': '6 (0.8%)', 'a': '794 (99.2%)'}
+latency p50=5.3ms p95=10.7ms p99=18.0ms max=1020.2ms
+--- baseline for comparison (healthy readiness, warm pods) ---
+deployment "orders-api" successfully rolled out
+requests=800 ok=800 errors=0  elapsed=20.0s
+codes={'200': 800}
+clusters={'a': '800 (100.0%)'}
+latency p50=5.3ms p95=11.9ms p99=14.9ms max=18.4ms

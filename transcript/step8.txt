@@ -1,0 +1,12 @@
+### step 8: 100% to b, then scale a to zero under load
+b weight set to 100% (a gets 0%)
+deployment "orders-api" successfully rolled out
+scaling a to 0 at t=4s
+requests=80 ok=80 errors=0  elapsed=15.1s
+codes={'200': 80}
+clusters={'b': '80 (100.0%)'}
+latency p50=1508.1ms p95=1519.9ms p99=1521.0ms max=1521.2ms
+--- cluster a pods ---
+No resources found in default namespace.
+--- front door ---
+front door: 200  weight to b: 100%  mirror: off

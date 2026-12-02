@@ -1,0 +1,10 @@
+weight=10
+requests=320 ok=320 errors=0  elapsed=8.0s
+codes={'200': 320}
+clusters={'a': '293 (91.6%)', 'b': '27 (8.4%)'}
+latency p50=6.5ms p95=12.6ms p99=17.6ms max=18.2ms
+weight=50
+requests=320 ok=320 errors=0  elapsed=8.0s
+codes={'200': 320}
+clusters={'b': '159 (49.7%)', 'a': '161 (50.3%)'}
+latency p50=5.9ms p95=12.2ms p99=16.8ms max=17.4ms

@@ -1,0 +1,14 @@
+### step 7a: 2 replicas, grace 1s, no preStop
+deployment "orders-api" successfully rolled out
+restarting at t=5s
+requests=110 ok=102 errors=8  elapsed=21.0s
+codes={'200': 102, '502': 8}
+clusters={'a': '102 (92.7%)', 'unknown': '8 (7.3%)'}
+latency p50=1506.4ms p95=1524.3ms p99=2003.4ms max=2924.6ms
+### step 7b: 2 replicas, grace 30s, preStop 5s
+deployment "orders-api" successfully rolled out
+restarting at t=5s
+requests=106 ok=105 errors=1  elapsed=21.1s
+codes={'timeout': 1, '200': 105}
+clusters={'unknown': '1 (0.9%)', 'a': '105 (99.1%)'}
+latency p50=1507.5ms p95=1518.5ms p99=1520.2ms max=10013.1ms

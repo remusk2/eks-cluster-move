@@ -1,0 +1,3 @@
+frontdoor/nginx.conf
+frontdoor/.state
+*.log

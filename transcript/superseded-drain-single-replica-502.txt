@@ -1,0 +1,7 @@
+### step 7a (retest): 1 replica, 10 rps of 1.5s requests, grace 1s, no preStop
+deployment "orders-api" successfully rolled out
+restarting at t=5s
+requests=83 ok=65 errors=18  elapsed=20.2s
+codes={'200': 65, '502': 18}
+clusters={'a': '65 (78.3%)', 'unknown': '18 (21.7%)'}
+latency p50=1507.7ms p95=1514.0ms p99=1515.6ms max=1515.6ms
